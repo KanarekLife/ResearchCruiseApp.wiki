@@ -1,0 +1,6 @@
+- Uwagi klienta:
+	- póki co jest na onedrive
+	- potem pomysł ze skrzynką email
+	- aktualnie pośrednikiem jest goluch
+- Aktualny PR jest pewnie ostatnim narazie
+- 
